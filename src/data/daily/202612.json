@@ -1,0 +1,86 @@
+[
+  {
+    "date": "2026-12-21",
+    "projects": [
+      {
+        "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+        "name": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+        "type": "新闻",
+        "author": "Anthropic",
+        "tags": [
+          "Anthropic",
+          "Cryptanalysis",
+          "AI Safety"
+        ],
+        "summary": {
+          "zh": "Anthropic更新使用政策并在Claude Opus 5.5等模型上线“cryptanalysis”自动拦截，禁止公众及研究者利用其开发或改进针对现实广泛使用密码学的攻击方法。",
+          "en": "Anthropic updated its Usage Policy and deployed automated 'cryptanalysis' safeguards on Claude Opus 5.5 and other models, banning the development or improvement of attacks on widely used cryptography.",
+          "ja": "Anthropicは利用ポリシーを更新し、Claude Opus 5.5などで自動保護措置「cryptanalysis」を導入。広く使われている暗号への攻撃手法の開発・改良を禁止した。"
+        },
+        "slogan": {
+          "zh": "【行业动态】Anthropic与OpenAI两大AI巨头相继禁止公开密码分析"
+        }
+      },
+      {
+        "url": "https://openai.com/policies/usage-policies/",
+        "name": "OpenAI Usage policies",
+        "type": "新闻",
+        "author": "OpenAI",
+        "tags": [
+          "OpenAI",
+          "Cryptanalysis",
+          "Usage Policy"
+        ],
+        "summary": {
+          "zh": "OpenAI修订Usage Policies，明确禁止利用其服务开发或改进针对现实广泛使用密码学的攻击，包括直接实质性推进此类攻击的数学研究。",
+          "en": "OpenAI updated its Usage Policies to explicitly prohibit using its services to develop or improve attacks on widely used real-world cryptography, including mathematical work that directly advances such attacks.",
+          "ja": "OpenAIはUsage Policiesを改定し、実世界のシステムを保護する暗号技術への攻撃の開発・改良（直接推進する数学研究を含む）へのサービス利用を明示的に禁止した。"
+        },
+        "slogan": {
+          "zh": "【ZK新闻】"
+        }
+      }
+    ],
+    "qas": [
+      {
+        "level": "beginner",
+        "question": {
+          "zh": "OpenAI和Anthropic为什么禁止公众用AI做密码分析？",
+          "en": "Why did OpenAI and Anthropic ban public use of AI for cryptanalysis?",
+          "ja": "なぜOpenAIとAnthropicはAIによる暗号解読（クリプトアナリシス）の一般利用を禁止したのか？"
+        },
+        "answer": {
+          "zh": "两家实验室在测试未发布的前沿模型时，发现AI能独立找出广泛使用的互联网密码学中的数学弱点，因此收紧政策以防被恶意利用破解现实加密系统。",
+          "en": "Both labs found unreleased models could uncover math weaknesses in widely used cryptography, prompting bans to prevent misuse.",
+          "ja": "両社が未公開のフロンティアモデルをテスト中、広く使われている暗号技術の数学的弱点をAIが独自に発見したため、悪用を防ぐ目的で制限を導入した。"
+        }
+      },
+      {
+        "level": "intermediate",
+        "question": {
+          "zh": "这些禁令是否意味着完全不能用AI写加密代码？",
+          "en": "Do these bans mean AI can no longer be used to write cryptographic code?",
+          "ja": "この禁止措置により、AIで暗号関連のコードを書くことも完全にできなくなるのか？"
+        },
+        "answer": {
+          "zh": "不是。常规工程与防御性任务仍被允许，例如实现标准加密协议、修复实现层面的Bug（如弱随机数生成）、解释已公开的学术论文以及设计新的密码方案。",
+          "en": "No. Standard encryption implementation, bug fixes (e.g., weak random seeds), explaining papers, and designing new schemes remain allowed.",
+          "ja": "いいえ。標準的な暗号の実装、実装バグ（弱い乱数シードなど）の修正、公開済み論文の解説、新しい暗号方式の設計といった通常の防御・開発作業は引き続き許可されている。"
+        }
+      },
+      {
+        "level": "expert",
+        "question": {
+          "zh": "密码学界联名公开信反对该禁令的核心论点是什么？",
+          "en": "What is the core argument of the cryptographers' open letter opposing the ban?",
+          "ja": "禁止措置に反対する暗号学者の公開書簡の核心的な主張は何か？"
+        },
+        "answer": {
+          "zh": "学者们指出密码分析是验证和加固加密系统的必要手段；一刀切限制合法研究者无法阻止恶意行为者使用开源或替代模型，反而会让防御方处于不对称劣势，削弱整体网络安全。",
+          "en": "Cryptanalysis is vital for secure design; banning defenders fails to stop adversaries using open models, weakening overall security.",
+          "ja": "暗号解読は安全な暗号システムを設計・検証するために不可欠であり、正当な防御側の研究を制限しても攻撃者はオープンウェイト等の別モデルを利用できるため、防御側が不利になり全体の安全性が損なわれると主張している。"
+        }
+      }
+    ]
+  }
+]
