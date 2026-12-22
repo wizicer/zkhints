@@ -82,5 +82,93 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "projects": [
+      {
+        "url": "https://x.com/SuccinctJT/status/2135074897324097655",
+        "name": "Dovetail: Fast aggregation of ML-DSA signatures with a lattice SNARK",
+        "type": "博客",
+        "author": "Alberto Centelles, Quang Dao, Justin Thaler",
+        "tags": [
+          "Lattice SNARK",
+          "ML-DSA",
+          "Post-Quantum"
+        ],
+        "summary": {
+          "zh": "Justin Thaler等发布开源格SNARK方案Dovetail，用于高效聚合NIST后量子签名标准ML-DSA；在M5 Max笔记本上可在约1.2秒内将32,000个ML-DSA-44签名（77 MB）压缩为单个114 KB证明。",
+          "en": "Justin Thaler et al. released Dovetail, an open-source lattice SNARK for aggregating NIST's ML-DSA post-quantum signatures, compressing 32,000 ML-DSA-44 signatures (77 MB) into a 114 KB proof in ~1.2s on an M5 Max laptop.",
+          "ja": "Justin ThalerらはNISTの耐量子署名標準ML-DSAを集約するオープンソースの格子SNARK「Dovetail」を発表。M5 MaxノートPC上で32,000個のML-DSA-44署名（77 MB）を約1.2秒で114 KBの単一証明に圧縮する。"
+        },
+        "slogan": {
+          "zh": "【ZK技术】Dovetail：1.2秒聚合3.2万个ML-DSA后量子签名，77MB压缩至114KB"
+        },
+        "notes": {
+          "zh": [
+            "支持聚合NIST首选后量子签名标准ML-DSA的全部三个安全级别，代码已在github.com/a16z/dovetail开源",
+            "M5 Max实测每秒聚合约27,000个ML-DSA-44签名，Prover开销仅为原生验签的22~33倍，比已知最佳哈希签名聚合快一个数量级",
+            "批量规模每翻倍，证明仅增长约1 KB；32,000签名规模下体积比Zhang和Zhang近期工作小约14倍",
+            "采用混合域设计：仅在二元域证明Keccak/SHAKE256哈希，再将最终声明转换为素数域格承诺（Akita）单次opening联合验证",
+            "基于Akita构建，安全性仅依赖Fiat-Shamir与Module-SIS假设，不引入ML-DSA之外的新密码学假设"
+          ],
+          "en": [
+            "Aggregates all three security levels of NIST's ML-DSA standard; open-sourced at github.com/a16z/dovetail.",
+            "Aggregates ~27,000 ML-DSA-44 signatures/sec on M5 Max (22–33x native verification overhead), an order of magnitude faster than prior hash-based aggregation.",
+            "Proof grows by only ~1 KB per batch doubling, ~14x smaller than Zhang & Zhang's recent work at 32,000 signatures.",
+            "Hybrid field design: proves Keccak/SHAKE256 hashing over a binary field, then folds the final claim into a prime-field lattice commitment (Akita) for a single opening.",
+            "Built on Akita, relying only on Fiat-Shamir and Module-SIS—adding no new assumptions beyond ML-DSA."
+          ],
+          "ja": [
+            "NISTのML-DSA標準の全3セキュリティレベルに対応し、github.com/a16z/dovetailでオープンソース公開。",
+            "M5 Maxで毎秒約27,000個のML-DSA-44署名を集約（ネイティブ検証比22〜33倍のオーバーヘッド）、従来のハッシュベース集約より1桁高速。",
+            "バッチサイズが倍増しても証明は約1 KBしか増加せず、32,000署名時でZhang & Zhangの先行研究より約14倍小型。",
+            "Keccak/SHAKE256ハッシュのみを二元体で証明し、最終主張を素数体の格子コミットメント（Akita）へ変換して単一openingで一括検証。",
+            "Akita上に構築され、安全性はFiat-ShamirとModule-SISのみに依存し、ML-DSA以外の新たな仮定を追加しない。"
+          ]
+        }
+      }
+    ],
+    "qas": [
+      {
+        "level": "beginner",
+        "question": {
+          "zh": "为什么ML-DSA后量子签名需要聚合压缩？",
+          "en": "Why do ML-DSA post-quantum signatures need aggregation?",
+          "ja": "なぜML-DSA耐量子署名には集約・圧縮が必要なのか？"
+        },
+        "answer": {
+          "zh": "单个ML-DSA签名至少有2,420字节，远大于传统椭圆曲线签名的64字节；高频验签系统需要通过聚合证明来大幅降低存储和验证开销。",
+          "en": "Each ML-DSA signature is at least 2,420 bytes versus 64 bytes for elliptic-curve signatures, so high-throughput systems need aggregation to cut storage and verification costs.",
+          "ja": "ML-DSA署名は1つあたり最低2,420バイトあり、従来の楕円曲線署名の64バイトと比べて非常に大きいため、高頻度な検証システムでは集約による圧縮が不可欠となる。"
+        }
+      },
+      {
+        "level": "intermediate",
+        "question": {
+          "zh": "Dovetail如何解决ML-DSA中Keccak哈希证明昂贵的问题？",
+          "en": "How does Dovetail efficiently prove Keccak hashing in ML-DSA?",
+          "ja": "DovetailはML-DSA内のKeccakハッシュ証明のコストをどう抑えているか？"
+        },
+        "answer": {
+          "zh": "它仅在擅长位运算的二元域中证明SHAKE256哈希，再将最终声明转换回素数域格承诺（Akita）中与算术部分一同通过单次opening验证。",
+          "en": "It proves SHAKE256 hashing over a binary field, then reduces the final claim into the prime-field Akita lattice commitment for a single combined opening.",
+          "ja": "ビット演算に適した二元体でSHAKE256ハッシュのみを証明し、その最終主張を素数体の格子コミットメント（Akita）へ変換して算術部分と単一openingで一括検証する。"
+        }
+      },
+      {
+        "level": "expert",
+        "question": {
+          "zh": "Dovetail的安全性是否引入了ML-DSA之外的新假设？",
+          "en": "Does Dovetail introduce new cryptographic assumptions beyond ML-DSA?",
+          "ja": "DovetailはML-DSA以外の新たな暗号学的仮定を導入しているか？"
+        },
+        "answer": {
+          "zh": "没有。它基于Akita多项式承诺方案，安全性仅依赖Fiat-Shamir变换与Module-SIS困难性（参数难度约等同于伪造ML-DSA-65签名），与ML-DSA同源。",
+          "en": "No. Built on Akita, its security relies solely on Fiat-Shamir and Module-SIS hardness (tuned to roughly ML-DSA-65 security), matching ML-DSA's foundations.",
+          "ja": "いいえ。Akita多項式コミットメント上に構築されており、安全性はML-DSAと同じFiat-Shamir変換とModule-SIS困難性（ML-DSA-65相当のパラメータ設定）のみに依存する。"
+        }
+      }
+    ]
   }
 ]
