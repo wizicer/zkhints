@@ -170,5 +170,93 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "projects": [
+      {
+        "url": "https://github.com/anthropics/crypto-notes",
+        "name": "crypto-notes",
+        "type": "开源",
+        "author": "Anthropic (Claude)",
+        "tags": [
+          "Post-Quantum",
+          "Cryptography",
+          "Claude"
+        ],
+        "summary": {
+          "zh": "Anthropic在GitHub开源crypto-notes仓库，公开222篇由Claude撰写的密码学与复杂性理论研究草稿，涵盖门限及形式化验证ML-DSA、MPC-in-the-Head以及Bitcoin/Zcash抗量子升级分析，采用MIT/CC0双许可。",
+          "en": "Anthropic open-sourced crypto-notes on GitHub, releasing 222 Claude-authored working research notes on cryptography and complexity theory—covering threshold/verified ML-DSA, MPC-in-the-Head, and Bitcoin/Zcash post-quantum upgrades under MIT/CC0 1.0.",
+          "ja": "AnthropicはGitHubでcrypto-notesを公開し、Claudeが執筆した暗号学と計算複雑性理論の未洗練の研究ノート222件（閾値・形式検証ML-DSA、MPC-in-the-Head、Bitcoin/Zcash耐量子移行分析など）をMIT/CC0 1.0で提供した。"
+        },
+        "slogan": {
+          "zh": "【开源】Anthropic发布crypto-notes：Claude撰写的222篇密码学与抗量子研究笔记"
+        },
+        "notes": {
+          "zh": [
+            "仓库共收录222篇研究笔记，全部标注由Claude撰写",
+            "研究主题优先涵盖统计零知识（SZK）、MPC-in-the-Head（含门限方案与FAEST）以及Zcash抗量子隐私账本等ZK相关方向",
+            "同时覆盖门限及形式化验证ML-DSA、后量子VOPRF、FrodoKEM/ML-KEM优化及Bitcoin抗量子升级评估",
+            "仓库明确定位为未经严格打磨的“rough notes and working ideas”，不提供任何担保且不接受外部PR或Issue",
+            "内容采用MIT与CC0 1.0双许可协议开源"
+          ],
+          "en": [
+            "Contains 222 research notes, all authored by Claude.",
+            "Highlights ZK-related topics including Statistical Zero-Knowledge (SZK), MPC-in-the-Head (threshold & FAEST), and post-quantum Zcash.",
+            "Also covers threshold/verified ML-DSA, PQ-VOPRF, FrodoKEM/ML-KEM optimizations, and Bitcoin post-quantum upgrade evaluations.",
+            "Explicitly presented 'as is' as unpolished working ideas without warranty; pull requests and issues are not accepted.",
+            "Dual-licensed under MIT or CC0 1.0."
+          ],
+          "ja": [
+            "計222件の研究ノートを収録し、すべてClaudeが執筆。",
+            "統計的ゼロ知識（SZK）、MPC-in-the-Head（閾値方式・FAEST）、耐量子ZcashなどZK関連テーマを中心にカバー。",
+            "閾値・形式検証ML-DSA、PQ-VOPRF、FrodoKEM/ML-KEM最適化、Bitcoinの耐量子移行評価も収録。",
+            "未洗練の作業メモとして無保証で現状のまま公開されており、外部からのPRやIssueは受け付けない方針。",
+            "MITとCC0 1.0のデュアルライセンスで公開。"
+          ]
+        }
+      }
+    ],
+    "qas": [
+      {
+        "level": "beginner",
+        "question": {
+          "zh": "Anthropic的crypto-notes仓库主要包含什么内容？",
+          "en": "What is inside Anthropic's crypto-notes repository?",
+          "ja": "Anthropicのcrypto-notesリポジトリには主に何が含まれているか？"
+        },
+        "answer": {
+          "zh": "里面包含222篇由Claude撰写的密码学、后量子安全与复杂性理论研究草稿，采用MIT/CC0开源协议分享以促进社区讨论。",
+          "en": "It contains 222 Claude-authored working notes on cryptography, post-quantum security, and complexity theory under MIT/CC0.",
+          "ja": "Claudeが執筆した暗号学、耐量子セキュリティ、計算複雑性理論に関する222件の研究草稿が含まれ、MIT/CC0で公開されている。"
+        }
+      },
+      {
+        "level": "intermediate",
+        "question": {
+          "zh": "这些笔记与后量子密码及区块链有何关联？",
+          "en": "How do these notes relate to post-quantum cryptography and blockchains?",
+          "ja": "これらのノートは耐量子暗号やブロックチェーンとどう関係しているか？"
+        },
+        "answer": {
+          "zh": "笔记涵盖ML-DSA门限签名与形式化验证、PQ-VOPRF等后量子原语，并专门分析了Bitcoin和Zcash的抗量子升级提案与边界问题。",
+          "en": "They cover threshold/verified ML-DSA and PQ-VOPRF, plus technical reviews of post-quantum upgrade proposals for Bitcoin and Zcash.",
+          "ja": "閾値・形式検証ML-DSAやPQ-VOPRFなどの耐量子プリミティブに加え、BitcoinやZcashの耐量子移行提案の技術的課題も分析している。"
+        }
+      },
+      {
+        "level": "expert",
+        "question": {
+          "zh": "使用或引用crypto-notes里的结论时需要注意什么？",
+          "en": "What caveats apply when using or citing crypto-notes?",
+          "ja": "crypto-notesの内容を利用・引用する際の注意点は何か？"
+        },
+        "answer": {
+          "zh": "这些内容明确标注为未经人类逐一背书或完整审校的“working ideas”，不提供正确性担保且不接受PR，引用前需独立验证其数学推导与工程细节。",
+          "en": "They are unpolished 'as-is' working ideas without warranty or PR support, so claims and proofs require independent verification.",
+          "ja": "人間による正式な査読や保証のない「現状のまま」の作業メモであり、PRも受け付けないため、数式や設計の独立した検証が必要となる。"
+        }
+      }
+    ]
   }
 ]
