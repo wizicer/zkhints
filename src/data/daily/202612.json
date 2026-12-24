@@ -258,5 +258,93 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "projects": [
+      {
+        "url": "https://aztec.network/blog/accelerating-post-quantum-aztec",
+        "name": "Accelerating Post-Quantum Aztec",
+        "type": "博客",
+        "author": "Aztec Network",
+        "tags": [
+          "Aztec",
+          "zkVM",
+          "Post-Quantum"
+        ],
+        "summary": {
+          "zh": "Aztec宣布将全面抗量子迁移目标提前至2027年底，架构上全面转向基于二元域的zkVM（融合leanVM与Jolt技术）以消除对椭圆曲线的依赖，并已开放新版zkVM Prover公测。",
+          "en": "Aztec accelerated its full post-quantum migration target to the end of 2027, pivoting to a binary-field zkVM architecture (leveraging leanVM and Jolt technology) to eliminate elliptic-curve reliance and opening its new zkVM prover for public testing.",
+          "ja": "Aztecは完全な耐量子移行の目標時期を2027年末に前倒しし、楕円曲線への依存を排するため二元体ベースのzkVM設計（leanVMやJolt技術を活用）へ移行するとともに、新しいzkVM Proverの公開テストを開始した。"
+        },
+        "slogan": {
+          "zh": "【ZK博客】Aztec全面转向zkVM架构：告别椭圆曲线，2027年底实现全栈抗量子"
+        },
+        "notes": {
+          "zh": [
+            "将完全后量子安全升级目标大幅提前至2027年底，涵盖账户签名、用户证明及以太坊结算层",
+            "核心架构转向基于二元域的zkVM，融合以太坊基金会leanVM与Jolt团队技术，消除对椭圆曲线的依赖",
+            "协议逻辑与隐私智能合约可在同一执行轨迹中运行，无需为每个合约单独编译电路，并通过扩展环权限系统支持隐私执行",
+            "抗量子版本Aztec已在内部测试网运行，支持在普通浏览器标签页中高效生成客户端证明",
+            "新版zkVM Prover现已面向开发者开放公测"
+          ],
+          "en": [
+            "Moves full post-quantum migration target to late 2027, covering account signatures, user proofs, and Ethereum settlement.",
+            "Pivots to a binary-field zkVM architecture incorporating Ethereum Foundation's leanVM and Jolt technology to remove elliptic-curve dependencies.",
+            "Runs protocol logic and private smart contracts in a unified execution trace without per-contract circuit compilation, using an extended ring-based permission system.",
+            "An early post-quantum version is already live on an internal testnet, generating client-side proofs inside an ordinary browser tab.",
+            "Opens the new zkVM prover for public developer testing."
+          ],
+          "ja": [
+            "アカウント署名、ユーザー証明、Ethereum決済を含む完全な耐量子移行目標を2027年末へ前倒し。",
+            "Ethereum FoundationのleanVMやJolt技術を取り入れた二元体ベースのzkVMへ移行し、楕円曲線への依存を排除。",
+            "プロトコルロジックとプライベートスマートコントラクトを単一の実行トレースで処理し、コントラクトごとの回路コンパイルを不要化。",
+            "初期の耐量子版Aztecはすでに内部テストネットで稼働しており、通常のブラウザタブ上でクライアント証明を高速生成可能。",
+            "新しいzkVM Proverを開発者向けの公開テストとして開放。"
+          ]
+        }
+      }
+    ],
+    "qas": [
+      {
+        "level": "beginner",
+        "question": {
+          "zh": "Aztec为什么要放弃传统椭圆曲线电路而转向zkVM？",
+          "en": "Why is Aztec shifting from elliptic-curve circuits to a zkVM?",
+          "ja": "なぜAztecは従来の楕円曲線回路からzkVMへ移行するのか？"
+        },
+        "answer": {
+          "zh": "为了彻底消除对易受量子及高级密码分析威胁的椭圆曲线的依赖，同时免去为每个隐私合约单独编译电路的开销，实现更高效的后量子可编程隐私。",
+          "en": "To eliminate reliance on vulnerable elliptic curves for post-quantum security and remove per-contract circuit compilation overhead.",
+          "ja": "脆弱な楕円曲線への依存を排除して耐量子セキュリティを実現しつつ、コントラクトごとの回路コンパイル負担をなくすため。"
+        }
+      },
+      {
+        "level": "intermediate",
+        "question": {
+          "zh": "Aztec新版zkVM在技术栈上有哪些关键特点？",
+          "en": "What are the key technical features of Aztec's new zkVM?",
+          "ja": "Aztecの新しいzkVMの技術的な特徴は何か？"
+        },
+        "answer": {
+          "zh": "它采用二元域设计，结合了以太坊基金会leanVM与Jolt的相关技术，支持协议逻辑与隐私合约在同一执行轨迹运行，并能直接在浏览器标签页生成客户端证明。",
+          "en": "Built on binary fields with leanVM and Jolt technology, it runs protocol and private contract logic in one trace and generates proofs in a browser tab.",
+          "ja": "二元体設計とleanVM・Jolt技術を採用し、プロトコルとプライベートコントラクトを単一トレースで実行し、ブラウザタブ上で証明を生成できる。"
+        }
+      },
+      {
+        "level": "expert",
+        "question": {
+          "zh": "Aztec此前已抗“先窃取后解密”，2027年底的升级重点补齐哪些环节？",
+          "en": "What gaps does Aztec's late-2027 post-quantum upgrade address?",
+          "ja": "Aztecの2027年末の耐量子アップグレードではどの領域が強化されるか？"
+        },
+        "answer": {
+          "zh": "Aztec加密状态层自第一天起即抗“先窃取后解密”，而2027年底的完整后量子迁移将重点把账户签名、用户端零知识证明以及以太坊L1结算验证全面替换为后量子密码原语。",
+          "en": "While state encryption already resists harvest-now-decrypt-later attacks, the upgrade transitions account signatures, user proofs, and Ethereum settlement to post-quantum primitives.",
+          "ja": "暗号化状態は当初から「今盗んで後で解読」攻撃に耐性があるが、2027年末の移行ではアカウント署名、ユーザー証明、Ethereum決済を耐量子プリミティブへ刷新する。"
+        }
+      }
+    ]
   }
 ]
