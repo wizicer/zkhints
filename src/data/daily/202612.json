@@ -346,5 +346,93 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "projects": [
+      {
+        "url": "https://www.zksync.io/blog/introducing-airbender-prime",
+        "name": "Introducing Airbender Prime",
+        "type": "博客",
+        "author": "ZKsync",
+        "tags": [
+          "ZKsync",
+          "Airbender",
+          "Post-Quantum"
+        ],
+        "summary": {
+          "zh": "ZKsync紧急发布v0.34.2升级并在ZKsync Era激活基于纯哈希的后量子证明系统Airbender Prime（采用GKR与WHIR），与原Boojum系统组成双证明验证，彻底摆脱对BN254曲线的单一依赖。",
+          "en": "ZKsync deployed the emergency v0.34.2 upgrade on ZKsync Era, activating Airbender Prime—a purely hash-based post-quantum proving system using GKR and WHIR—alongside Boojum for dual-proof verification without sole reliance on BN254.",
+          "ja": "ZKsyncは緊急アップグレードv0.34.2を実施し、ZKsync Era上でGKRとWHIRを用いた純ハッシュベースの耐量子証明システム「Airbender Prime」を有効化。Boojumとの二重証明検証によりBN254への単独依存を解消した。"
+        },
+        "slogan": {
+          "zh": "【ZK博客】ZKsync Era上线Airbender Prime：基于GKR与WHIR的纯哈希后量子双证明升级"
+        },
+        "notes": {
+          "zh": [
+            "响应以太坊基金会对BN254曲线的安全警报，ZKsync紧急升级委员会批准v0.34.2作为Category 1安全补丁快速上线",
+            "Airbender Prime完全基于哈希函数构建（结合GKR协议与WHIR多项式承诺），不依赖椭圆曲线运算，具备抗量子安全性",
+            "在ZKsync Era及兼容EraVM链上与现有Boojum证明系统并行运行，形成双证明（Dual-Proof）验证机制",
+            "所有交易批次在以太坊L1结算前必须同时通过两套证明验证，确保BN254单点失效无法伪造状态转换",
+            "相关代码已在github.com/matter-labs/zksync-airbender开源"
+          ],
+          "en": [
+            "Fast-tracked as a Category 1 emergency security patch (v0.34.2) by the ZKsync Security Council and Foundation following the Ethereum Foundation's BN254 warning.",
+            "Airbender Prime is purely hash-based (combining GKR and WHIR), eliminating elliptic-curve assumptions for post-quantum security.",
+            "Runs alongside Boojum on ZKsync Era and compatible EraVM chains as a dual-proof verification system.",
+            "Transaction batches must pass both proof verifications before Ethereum settlement, preventing fraudulent batches if BN254 is compromised.",
+            "Open-sourced at github.com/matter-labs/zksync-airbender."
+          ],
+          "ja": [
+            "Ethereum FoundationのBN254警告を受け、ZKsyncセキュリティ評議会と財団がCategory 1緊急パッチ（v0.34.2）として迅速に承認・適用。",
+            "Airbender PrimeはGKRとWHIRを組み合わせた純ハッシュベース構成で、楕円曲線への依存を排除し耐量子安全性を確保。",
+            "ZKsync Eraおよび互換EraVMチェーン上で既存のBoojumと並行稼働し、二重証明検証を構成。",
+            "トランザクションバッチはEthereum決済前に両方の検証を通過する必要があり、BN254の侵害単独による不正を防止。",
+            "関連コードはgithub.com/matter-labs/zksync-airbenderでオープンソース公開されている。"
+          ]
+        }
+      }
+    ],
+    "qas": [
+      {
+        "level": "beginner",
+        "question": {
+          "zh": "ZKsync为什么要紧急上线Airbender Prime？",
+          "en": "Why did ZKsync urgently deploy Airbender Prime?",
+          "ja": "なぜZKsyncはAirbender Primeを緊急導入したのか？"
+        },
+        "answer": {
+          "zh": "以太坊基金会警告BN254椭圆曲线不再安全，ZKsync因此紧急上线不依赖椭圆曲线的纯哈希证明系统，消除单点密码学风险。",
+          "en": "Following the Ethereum Foundation's BN254 warning, ZKsync deployed a hash-based prover to eliminate single-point elliptic-curve risk.",
+          "ja": "Ethereum FoundationがBN254の脆弱性を警告したため、楕円曲線に依存しないハッシュベース証明器を導入し単一障害点を解消するため。"
+        }
+      },
+      {
+        "level": "intermediate",
+        "question": {
+          "zh": "双证明（Dual-Proof）机制是如何保障结算安全的？",
+          "en": "How does dual-proof verification protect settlement security?",
+          "ja": "二重証明（Dual-Proof）メカニズムはどのように決済の安全性を守るのか？"
+        },
+        "answer": {
+          "zh": "每批交易必须在以太坊L1同时通过Airbender Prime与Boojum两套独立证明的验证才能结算，即使BN254被攻破也无法提交虚假状态。",
+          "en": "Batches must pass both Airbender Prime and Boojum verifiers on Ethereum before settlement, blocking fraud even if BN254 fails.",
+          "ja": "各バッチは決済前にEthereum上でAirbender PrimeとBoojumの両方の検証を通過する必要があり、BN254が破られても不正を防げる。"
+        }
+      },
+      {
+        "level": "expert",
+        "question": {
+          "zh": "Airbender Prime底层采用了哪些核心ZK技术组件？",
+          "en": "What core ZK primitives power Airbender Prime?",
+          "ja": "Airbender Primeの基盤にはどのようなZK技術が使われているか？"
+        },
+        "answer": {
+          "zh": "它采用GKR分层交互式证明协议与基于编码/哈希的WHIR多项式承诺方案，完全避开双线性配对运算，从而同时实现高吞吐与后量子安全。",
+          "en": "It combines the GKR protocol with the hash-based WHIR polynomial commitment scheme, avoiding pairings for high throughput and post-quantum security.",
+          "ja": "GKRプロトコルとハッシュベースのWHIR多項式コミットメントを組み合わせてペアリング演算を回避し、高速性と耐量子安全性を両立している。"
+        }
+      }
+    ]
   }
 ]
