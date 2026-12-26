@@ -434,5 +434,84 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "projects": [
+      {
+        "name": "zkLink Nova Network Sunset Announcement",
+        "url": "https://x.com/zkLink_Official/status/2136508023095095447",
+        "type": "新闻",
+        "author": "zkLink",
+        "tags": [
+          "Layer3",
+          "zkEVM",
+          "Security"
+        ],
+        "summary": {
+          "zh": "zkLink团队宣布决定关停zkLink Nova网络，称经过对运营成本及不断上升的网络安全威胁的审慎评估，这是最负责任的方案。官方设定的正式下线日期为2027年1月25日；在此之前网络仍保持运行，用户可正常发起提款，团队强烈建议所有用户在截止日期前完成资产提取，并提醒仅通过官方渠道获取信息，团队绝不会通过私信联系用户。",
+          "en": "The zkLink team announced its decision to sunset the zkLink Nova network after evaluating operational costs and increasing network security threats. The official sunset date is January 25, 2027, until which the network remains operational for normal withdrawals, and users are strongly urged to withdraw assets before the deadline and rely only on official channels.",
+          "ja": "zkLinkチームは、運用コストと増大するネットワークセキュリティ上の脅威を精査した結果、zkLink Novaネットワークを終了すると発表した。公式の終了日は2027年1月25日で、それまでは通常どおり出金が可能であり、期限前に資産を引き出し、公式チャネルのみを信頼するよう強く呼びかけている。"
+        },
+        "slogan": {
+          "zh": "聚合型L3 zkEVM网络zkLink Nova宣布将于2027年1月25日正式关停，提醒用户提前完成提款"
+        },
+        "notes": {
+          "zh": [
+            "zkLink Nova是基于ZK Stack构建的聚合型Layer 3 zkEVM Rollup网络，也是zkLink唯一由官方直接运营的通用公共网络；其另一产品线zkLink X定位为面向应用链的模块化基础设施与SDK。",
+            "持有zkLink Nova链上资产的用户需在2027年1月25日前通过官方渠道完成提款，并警惕假冒客服或钓鱼私信。"
+          ],
+          "en": [
+            "zkLink Nova is an aggregated Layer 3 zkEVM rollup built on ZK Stack and the only general-purpose public network operated directly by zkLink, whereas zkLink X is a modular app-rollup infrastructure/SDK.",
+            "Users with assets on zkLink Nova should complete withdrawals via official channels before January 25, 2027, and watch out for phishing DMs."
+          ],
+          "ja": [
+            "zkLink NovaはZK Stack基盤の集約型Layer 3 zkEVMロールアップであり、zkLinkが直接運営する唯一の汎用パブリックネットワーク（zkLink Xはアプリ特化型ロールアップ向けのモジュラー基盤/SDK）である。",
+            "zkLink Nova上に資産を保有するユーザーは2027年1月25日までに公式チャネルから出金を完了し、なりすましDMに注意する必要がある。"
+          ]
+        }
+      }
+    ],
+    "qas": [
+      {
+        "level": "beginner",
+        "question": {
+          "zh": "zkLink Nova是什么，为什么宣布关停？",
+          "en": "What is zkLink Nova, and why is it shutting down?",
+          "ja": "zkLink Novaとは何で、なぜ終了するのですか？"
+        },
+        "answer": {
+          "zh": "zkLink Nova是一个聚合以太坊及多个Layer 2流动性的Layer 3 zkEVM网络。团队在公告中表示，经过对运营成本和不断上升的网络安全威胁的评估，决定于2027年1月25日正式关停该网络。",
+          "en": "It is an aggregated Layer 3 zkEVM network; the team cited rising operational costs and increasing security threats for its January 25, 2027 shutdown.",
+          "ja": "zkLink Novaはイーサリアムや複数のL2の流動性を集約するL3 zkEVMネットワークで、運用コストと増大するセキュリティ脅威を理由に2027年1月25日の終了が決定された。"
+        }
+      },
+      {
+        "level": "intermediate",
+        "question": {
+          "zh": "关停前用户的链上资产会受影响吗，该如何操作？",
+          "en": "Are user funds affected before the sunset, and what should users do?",
+          "ja": "終了前にユーザー資産への影響はあり、どう対応すべきですか？"
+        },
+        "answer": {
+          "zh": "在2027年1月25日正式下线前，网络仍会继续运行，用户可正常发起提款。官方建议所有用户尽早在截止日期前完成资产提取，并仅通过官方公告渠道核实操作入口。",
+          "en": "The network stays open for normal withdrawals until January 25, 2027; users should withdraw all funds early via official channels.",
+          "ja": "2027年1月25日の終了日までは通常どおり稼働し出金可能だが、期限前に公式チャネルから早めに出金を完了することが推奨されている。"
+        }
+      },
+      {
+        "level": "expert",
+        "question": {
+          "zh": "zkLink Nova下线后，zkLink体系下还有其他公共主链吗？",
+          "en": "Does zkLink operate any other public chains after Nova sunsets?",
+          "ja": "zkLink Novaの終了後、zkLinkには他にパブリックチェーンがありますか？"
+        },
+        "answer": {
+          "zh": "没有。Nova是zkLink唯一由官方直接运营的通用公共网络；公告中未指定Nova的直接后继链，其另一产品线zkLink X则是面向开发者的模块化App-Rollup基础设施，而非单独运营的公共主链。",
+          "en": "No. Nova is its only operated public chain, no successor was announced, and zkLink X is a modular app-rollup SDK.",
+          "ja": "いいえ。Novaは公式が直接運営する唯一の汎用パブリックネットワークであり、後継チェーンの発表はなく、zkLink Xは開発者向けのモジュラーApp-Rollup基盤である。"
+        }
+      }
+    ]
   }
 ]
