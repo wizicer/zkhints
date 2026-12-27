@@ -446,7 +446,7 @@
         "tags": [
           "Layer3",
           "zkEVM",
-          "Security"
+          "Sunset"
         ],
         "summary": {
           "zh": "zkLink团队宣布决定关停zkLink Nova网络，称经过对运营成本及不断上升的网络安全威胁的审慎评估，这是最负责任的方案。官方设定的正式下线日期为2027年1月25日；在此之前网络仍保持运行，用户可正常发起提款，团队强烈建议所有用户在截止日期前完成资产提取，并提醒仅通过官方渠道获取信息，团队绝不会通过私信联系用户。",
@@ -510,6 +510,88 @@
           "zh": "没有。Nova是zkLink唯一由官方直接运营的通用公共网络；公告中未指定Nova的直接后继链，其另一产品线zkLink X则是面向开发者的模块化App-Rollup基础设施，而非单独运营的公共主链。",
           "en": "No. Nova is its only operated public chain, no successor was announced, and zkLink X is a modular app-rollup SDK.",
           "ja": "いいえ。Novaは公式が直接運営する唯一の汎用パブリックネットワークであり、後継チェーンの発表はなく、zkLink Xは開発者向けのモジュラーApp-Rollup基盤である。"
+        }
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "projects": [
+      {
+        "name": "Two-Sided Full-Round Erasure on Poseidon2: Improved Algebraic Collision, Preimage, and Gröbner-Basis Attacks on Poseidon2-64 ($t = 8$) and Poseidon2-31 ($t = 16, 24$)",
+        "url": "https://eprint.iacr.org/2026/3510",
+        "type": "论文",
+        "author": "Chucheng Xiang",
+        "tags": [
+          "Poseidon2",
+          "Cryptanalysis",
+          "Hash"
+        ],
+        "summary": {
+          "zh": "论文在Poseidon2外部线性层 $M_E = P_k \\otimes M_4$ 中发现了零自由度代数弱点，提出“双侧全轮擦除”与加权Gröbner基攻击CheapLunch，并评估了线性层改序对策的边界。",
+          "en": "Identifies a zero-degree-of-freedom algebraic weakness in Poseidon2's external layer $M_E = P_k \\otimes M_4$, introducing Two-Sided Full-Round Erasure and CheapLunch attacks while analyzing the $M_4 \\otimes P_k$ countermeasure.",
+          "ja": "Poseidon2の外部線形層 $M_E = P_k \\otimes M_4$ に自由度ゼロの代数的弱点を特定し、両側フルラウンド消去とCheapLunch攻撃を提案するとともに、$M_4 \\otimes P_k$ 対策の限界を解析した。"
+        },
+        "slogan": {
+          "zh": "Poseidon2外部线性层发现零自由度代数弱点，多款主流ZK参数安全余量被削薄1至4轮"
+        },
+        "notes": {
+          "zh": [
+            "直白结论：生产级完整轮数 Poseidon2 尚未被实际攻破，28.76 秒跑出的是削减部分轮数（如 KoalaBear-16 的 $R_F=8, R_P=2$）的简化实例，但理论安全余量被削薄了 1–4 轮。",
+            "波及参数：在未修改官方 Plonky3/HorizenLabs 规范下推进了 Poseidon2-64（$t=8$）与 Poseidon2-31（$t=16, 24$）的碰撞、原像及 Gröbner 基攻击（验证 25 组见证），单元素 CICO-1（$R_P=13$）不受影响。",
+            "方法与对策：提出的是新代数攻击技术而非新哈希；将线性层改为 $M_4 \\otimes P_k$ 时仅连续截断能提升最小重量（至 3 或 4），跨步截断依然脆弱。"
+          ],
+          "en": [
+            "Plain takeaway: Full-round production Poseidon2 is NOT broken; the 28.76s witness hits a reduced-round ($R_F=8, R_P=2$) instance on official constants, shrinking theoretical margins by 1–4 rounds.",
+            "Targets: Advances collision, preimage, and Gröbner-basis attacks on Poseidon2-64 ($t=8$) and Poseidon2-31 ($t=16, 24$) across 25 reduced-round witnesses, leaving CICO-1 ($R_P=13$) unaffected.",
+            "Methods & fix: Proposes new algebraic attacks rather than a new hash; under $M_4 \\otimes P_k$, only contiguous truncation raises minimum weight, while strided truncation remains vulnerable."
+          ],
+          "ja": [
+            "結論：本番のフルラウンド版Poseidon2は破られておらず、28.76秒の例は公式定数の縮小版（$R_F=8, R_P=2$）に対するものだが、理論上の安全余力は1〜4部分輪縮小した。",
+            "対象：Plonky3/HorizenLabs仕様のPoseidon2-64（$t=8$）・Poseidon2-31（$t=16, 24$）で25組の縮小版具体例を検証し、単一要素CICO-1（$R_P=13$）は影響を受けない。",
+            "手法と対策：新ハッシュではなく新攻撃手法を提案し、$M_4 \\otimes P_k$ でも連続切り詰めのみが最小重みを上げ、ストライド切り詰めは同様に脆弱であることを示した。"
+          ]
+        }
+      }
+    ],
+    "qas": [
+      {
+        "level": "beginner",
+        "question": {
+          "zh": "这篇论文说攻破了Plonky3的Poseidon2，是不是意味着现实里的ZK系统都不安全了？",
+          "en": "Does this mean production ZK systems using Plonky3's Poseidon2 are broken?",
+          "ja": "この論文でPlonky3のPoseidon2が破られたということは、本番のZKシステムも危険ですか？"
+        },
+        "answer": {
+          "zh": "不是。28.76秒攻破的是削减部分轮数的简化版（$R_F=8, R_P=2$），高轮数攻击复杂度仍在 $2^{123}$ 以上，生产级完整轮数版目前仍安全。",
+          "en": "No. The 28.76s break targets a reduced-round ($R_F=8, R_P=2$) instance; full-round production Poseidon2 remains practically secure, though its theoretical margin shrank.",
+          "ja": "いいえ。28.76秒の例は部分ラウンドを削った縮小版（$R_F=8, R_P=2$）であり、高ラウンドの攻撃計算量も $2^{123}$〜$2^{252}$ 以上であるため、本番のフルラウンド版は直ちに破られてはいない。"
+        }
+      },
+      {
+        "level": "intermediate",
+        "question": {
+          "zh": "论文发现的“零自由度代数弱点”具体指什么，对Poseidon2的安全性是提升还是降低？",
+          "en": "What is the zero-degree-of-freedom weakness, and does it raise or lower Poseidon2's security?",
+          "ja": "「自由度ゼロの代数的弱点」とは何で、Poseidon2の安全性は上がりましたか、下がりましたか？"
+        },
+        "answer": {
+          "zh": "降低了安全余量。外部线性层 $M_E = P_k \\otimes M_4$ 的块对称性让攻击者无需消耗自由度即可消去末轮 S-box，将可攻击轮数推进了 1–4 轮。",
+          "en": "It lowers Poseidon2's security margin: block symmetry in $M_E = P_k \\otimes M_4$ lets attackers erase the final S-box layer at zero freedom cost, pushing attacks 1–4 rounds further.",
+          "ja": "安全性評価を下げる（弱める）結果です。外部線形層 $M_E = P_k \\otimes M_4$ のブロック構造の対称性により、自由度を消費せず最終S-box層を消去でき、攻撃可能ラウンドが1〜4部分ラウンド延びた。"
+        }
+      },
+      {
+        "level": "expert",
+        "question": {
+          "zh": "论文提出了什么新攻击算法？仅仅把线性层换成 $M_4 \\otimes P_k$ 能彻底解决问题吗？",
+          "en": "What new attack techniques are proposed, and does switching to $M_4 \\otimes P_k$ fully fix it?",
+          "ja": "論文はどんな新攻撃手法を提案し、$M_4 \\otimes P_k$ への変更で完全に防げますか？"
+        },
+        "answer": {
+          "zh": "提出了双侧全轮擦除与 CheapLunch 加权 Gröbner 基攻击；改用 $M_4 \\otimes P_k$ 仅对连续截断有效，跨步截断依然同样脆弱。",
+          "en": "It proposes Two-Sided Full-Round Erasure and CheapLunch ($\\alpha^4$ degree drop in weighted Gröbner bases). Switching to $M_4 \\otimes P_k$ raises minimum weight to 3–4 only for contiguous truncation, while strided truncation stays vulnerable.",
+          "ja": "両側フルラウンド消去とCheapLunch（重み付きグレブナー基底の次数 $\\alpha^4$ 低減）を提案した。$M_4 \\otimes P_k$ 対策は連続切り詰めなら最小重みを3〜4に上げるが、ストライド切り詰めでは重み2のままで同様に脆弱である。"
         }
       }
     ]
