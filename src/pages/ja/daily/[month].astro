@@ -3,6 +3,8 @@ import Layout from "../../../layouts/Layout.astro";
 import { newsData, type ProcessedDailyNewsItem, type BilingualNotes, categoryAvatars, defaultAvatar } from "../../../data/daily/index";
 import { typeLabels } from "../../../utils/dailyTextGenerator";
 import { Image } from "astro:assets";
+import "katex/dist/katex.min.css";
+import { parseMarkdownWithMath as parseMarkdown } from "../../../utils/markdownMath";
 
 type DailyLang = 'en' | 'zh' | 'ja';
 
@@ -276,10 +278,9 @@ const getWeekdayColor = (weekdayNum: number): string => {
                             href={project.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            class="text-xl font-bold text-gray-900 hover:text-indigo-600 transition-colors line-clamp-2"
-                          >
-                            {project.name}
-                          </a>
+                            class="text-xl font-bold text-gray-900 hover:text-indigo-600 transition-colors line-clamp-3"
+                            set:html={parseMarkdown(project.name)}
+                          />
                           <span class={`flex-shrink-0 px-3 py-1 text-xs font-semibold rounded-full border ${typeColors[project.type] || 'bg-gray-100 text-gray-800 border-gray-300'}`}>
                             <span data-lang-en>{typeLabels.en[project.type] || project.type}</span>
                             <span data-lang-zh class="hidden">{typeLabels.zh[project.type] || project.type}</span>
@@ -307,9 +308,9 @@ const getWeekdayColor = (weekdayNum: number): string => {
                     <!-- Summary -->
                     <div class="mb-4 p-4 bg-gradient-to-r from-indigo-50 to-purple-50 rounded-lg">
                       <p class="text-gray-800 leading-relaxed twitter-content">
-                        <span data-lang-en>{getText(project.summary, 'en').replace(/{{name}}/g, '')}</span>
-                        <span data-lang-zh class="hidden">{getText(project.summary, 'zh').replace(/{{name}}/g, '')}</span>
-                        <span data-lang-ja class="hidden">{getText(project.summary, 'ja').replace(/{{name}}/g, '')}</span>
+                        <span data-lang-en set:html={parseMarkdown(getText(project.summary, 'en').replace(/{{name}}/g, ''))} />
+                        <span data-lang-zh class="hidden" set:html={parseMarkdown(getText(project.summary, 'zh').replace(/{{name}}/g, ''))} />
+                        <span data-lang-ja class="hidden" set:html={parseMarkdown(getText(project.summary, 'ja').replace(/{{name}}/g, ''))} />
                       </p>
                     </div>
 
@@ -343,9 +344,9 @@ const getWeekdayColor = (weekdayNum: number): string => {
                               <li class="flex items-start gap-2 text-sm text-gray-600">
                                 <span class="text-indigo-500 mt-1 flex-shrink-0">•</span>
                                 <span class="twitter-content">
-                                  <span data-lang-en>{notesEn[noteIndex] || ''}</span>
-                                  <span data-lang-zh class="hidden">{notesZh[noteIndex] || ''}</span>
-                                  <span data-lang-ja class="hidden">{notesJa[noteIndex] || ''}</span>
+                                  <span data-lang-en set:html={parseMarkdown(notesEn[noteIndex] || '')} />
+                                  <span data-lang-zh class="hidden" set:html={parseMarkdown(notesZh[noteIndex] || '')} />
+                                  <span data-lang-ja class="hidden" set:html={parseMarkdown(notesJa[noteIndex] || '')} />
                                 </span>
                               </li>
                             ));

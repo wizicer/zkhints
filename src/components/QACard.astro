@@ -1,6 +1,7 @@
 ---
 import { Image } from "astro:assets";
 import type { QAItem, BilingualText } from "../data/daily/types";
+import { parseMarkdownWithMath as parseMarkdown } from "../utils/markdownMath";
 
 import beginnerImg from "../assets/hinta/beginner.png";
 import applicationImg from "../assets/hinta/application.png";
@@ -77,24 +78,24 @@ const levelLabels = {
               </span> */}
             </div>
             <div class="message-bubble question-bubble">
-              <span data-lang-en>{qa.question.en}</span>
-              <span data-lang-zh class="hidden">
-                {qa.question.zh}
-              </span>
-              <span data-lang-ja class="hidden">
-                {qa.question.ja || qa.question.zh || qa.question.en}
-              </span>
+              <span data-lang-en set:html={parseMarkdown(qa.question.en)} />
+              <span data-lang-zh class="hidden" set:html={parseMarkdown(qa.question.zh)} />
+              <span
+                data-lang-ja
+                class="hidden"
+                set:html={parseMarkdown(qa.question.ja || qa.question.zh || qa.question.en)}
+              />
             </div>
           </div>
           <div class="chat-message answer">
             <div class="message-bubble answer-bubble">
-              <span data-lang-en>{qa.answer.en}</span>
-              <span data-lang-zh class="hidden">
-                {qa.answer.zh}
-              </span>
-              <span data-lang-ja class="hidden">
-                {qa.answer.ja || qa.answer.zh || qa.answer.en}
-              </span>
+              <span data-lang-en set:html={parseMarkdown(qa.answer.en)} />
+              <span data-lang-zh class="hidden" set:html={parseMarkdown(qa.answer.zh)} />
+              <span
+                data-lang-ja
+                class="hidden"
+                set:html={parseMarkdown(qa.answer.ja || qa.answer.zh || qa.answer.en)}
+              />
             </div>
             <div class="avatar-wrapper">
               <Image src={answerAvatar} alt="answer" class="chat-avatar" />
