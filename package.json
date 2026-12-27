@@ -14,7 +14,8 @@
     "notify": "tsx src/scripts/cli.js notify",
     "remote:notify": "git add src/data/daily/*.json && (git diff --cached --quiet -- src/data/daily/*.json || git commit -m \"update daily\" -- src/data/daily/*.json) && git push && [ -z \"$(git status --porcelain)\" ] && ssh icer@la-209 'export NVM_DIR=\"$HOME/.nvm\"; [ -s \"$NVM_DIR/nvm.sh\" ] && . \"$NVM_DIR/nvm.sh\"; cd ~/zkhints && git pull && npm run notify'",
     "translate:daily:ja": "node scripts/translate-daily-ja.js",
-    "telegram:updates": "node scripts/get-telegram-updates.js"
+    "telegram:updates": "node scripts/get-telegram-updates.js",
+    "news:fetch": "tsx scripts/fetch-zk-news.ts"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "^7.2.4",

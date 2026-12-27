@@ -1,0 +1,245 @@
+[
+  {
+    "id": "eprint",
+    "name": "IACR ePrint Archive",
+    "category": "paper",
+    "type": "rss",
+    "url": "https://eprint.iacr.org/rss/rss.xml",
+    "tags": ["paper", "cryptography", "zk"],
+    "enabled": true
+  },
+  {
+    "id": "arxiv-cr",
+    "name": "arXiv cs.CR (Cryptography & Security)",
+    "category": "paper",
+    "type": "rss",
+    "url": "https://rss.arxiv.org/rss/cs.CR",
+    "tags": ["paper", "cryptography", "security"],
+    "enabled": true
+  },
+  {
+    "id": "ethresear-ch",
+    "name": "Ethereum Research",
+    "category": "forum",
+    "type": "discourse",
+    "url": "https://ethresear.ch/latest.json",
+    "tags": ["ethereum", "zk", "post-quantum", "research"],
+    "enabled": true
+  },
+  {
+    "id": "delvingbitcoin",
+    "name": "Delving Bitcoin",
+    "category": "forum",
+    "type": "discourse",
+    "url": "https://delvingbitcoin.org/latest.json",
+    "tags": ["bitcoin", "cryptography", "post-quantum"],
+    "enabled": true
+  },
+  {
+    "id": "ef-blog",
+    "name": "Ethereum Foundation Blog",
+    "category": "blog",
+    "type": "rss",
+    "url": "https://blog.ethereum.org/en/feed.xml",
+    "tags": ["ethereum", "security", "zk"],
+    "enabled": true
+  },
+  {
+    "id": "vitalik",
+    "name": "Vitalik Buterin's Blog",
+    "category": "blog",
+    "type": "rss",
+    "url": "https://vitalik.eth.limo/feed.xml",
+    "tags": ["ethereum", "zk", "cryptography"],
+    "enabled": true
+  },
+  {
+    "id": "zksecurity",
+    "name": "zkSecurity Blog",
+    "category": "security",
+    "type": "html",
+    "url": "https://blog.zksecurity.xyz/",
+    "tags": ["zk", "security", "audit"],
+    "enabled": true
+  },
+  {
+    "id": "trailofbits",
+    "name": "Trail of Bits Blog",
+    "category": "security",
+    "type": "rss",
+    "url": "https://blog.trailofbits.com/feed/",
+    "tags": ["security", "cryptography", "audit"],
+    "enabled": true
+  },
+  {
+    "id": "quarkslab",
+    "name": "Quarkslab Blog",
+    "category": "security",
+    "type": "atom",
+    "url": "https://blog.quarkslab.com/feeds/all.atom.xml",
+    "tags": ["security", "cryptography"],
+    "enabled": true
+  },
+  {
+    "id": "symbolic-software",
+    "name": "Symbolic Software Blog",
+    "category": "security",
+    "type": "html",
+    "url": "https://symbolic.software/blog/",
+    "tags": ["cryptography", "formal-verification", "security"],
+    "enabled": true
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare Blog",
+    "category": "blog",
+    "type": "rss",
+    "url": "https://blog.cloudflare.com/rss/",
+    "tags": ["cryptography", "post-quantum", "security"],
+    "enabled": true
+  },
+  {
+    "id": "a16zcrypto",
+    "name": "a16z crypto",
+    "category": "blog",
+    "type": "rss",
+    "url": "https://a16zcrypto.com/feed/",
+    "tags": ["zk", "zkvm", "cryptography"],
+    "enabled": true
+  },
+  {
+    "id": "zkmesh",
+    "name": "ZK Mesh",
+    "category": "blog",
+    "type": "rss",
+    "url": "https://zkmesh.substack.com/feed",
+    "tags": ["zk", "newsletter"],
+    "enabled": true
+  },
+  {
+    "id": "succinct",
+    "name": "Succinct Blog",
+    "category": "zkvm",
+    "type": "html",
+    "url": "https://blog.succinct.xyz/",
+    "tags": ["zk", "zkvm", "sp1"],
+    "enabled": true
+  },
+  {
+    "id": "openvm",
+    "name": "OpenVM Blog",
+    "category": "zkvm",
+    "type": "html",
+    "url": "https://blog.openvm.dev/",
+    "tags": ["zk", "zkvm", "openvm"],
+    "enabled": true
+  },
+  {
+    "id": "brevis",
+    "name": "Brevis Blog",
+    "category": "zkvm",
+    "type": "rss",
+    "url": "https://blog.brevis.network/rss.xml",
+    "tags": ["zk", "coprocessor"],
+    "enabled": true
+  },
+  {
+    "id": "aztec",
+    "name": "Aztec Blog",
+    "category": "zkvm",
+    "type": "rss",
+    "url": "https://aztec.network/blog/rss.xml",
+    "tags": ["zk", "privacy", "noir"],
+    "enabled": true
+  },
+  {
+    "id": "zksync",
+    "name": "ZKsync Blog",
+    "category": "zkvm",
+    "type": "html",
+    "url": "https://www.zksync.io/blog",
+    "tags": ["zk", "rollup", "airbender"],
+    "enabled": true
+  },
+  {
+    "id": "risczero",
+    "name": "RISC Zero Blog",
+    "category": "zkvm",
+    "type": "html",
+    "url": "https://risczero.com/blog",
+    "tags": ["zk", "zkvm"],
+    "enabled": true
+  },
+  {
+    "id": "pse",
+    "name": "Privacy & Scaling Explorations (PSE)",
+    "category": "blog",
+    "type": "html",
+    "url": "https://pse.dev/blog",
+    "tags": ["zk", "privacy", "ethereum"],
+    "enabled": true
+  },
+  {
+    "id": "gh-sp1",
+    "name": "GitHub Releases: succinctlabs/sp1",
+    "category": "github",
+    "type": "atom",
+    "url": "https://github.com/succinctlabs/sp1/releases.atom",
+    "tags": ["zkvm", "sp1", "github"],
+    "enabled": true
+  },
+  {
+    "id": "gh-jolt",
+    "name": "GitHub Releases: a16z/jolt",
+    "category": "github",
+    "type": "atom",
+    "url": "https://github.com/a16z/jolt/releases.atom",
+    "tags": ["zkvm", "jolt", "github"],
+    "enabled": true
+  },
+  {
+    "id": "gh-risc0",
+    "name": "GitHub Releases: risc0/risc0",
+    "category": "github",
+    "type": "atom",
+    "url": "https://github.com/risc0/risc0/releases.atom",
+    "tags": ["zkvm", "risc0", "github"],
+    "enabled": true
+  },
+  {
+    "id": "gh-openvm",
+    "name": "GitHub Releases: openvm-org/openvm",
+    "category": "github",
+    "type": "atom",
+    "url": "https://github.com/openvm-org/openvm/releases.atom",
+    "tags": ["zkvm", "openvm", "github"],
+    "enabled": true
+  },
+  {
+    "id": "gh-stwo",
+    "name": "GitHub Releases: starkware-libs/stwo",
+    "category": "github",
+    "type": "atom",
+    "url": "https://github.com/starkware-libs/stwo/releases.atom",
+    "tags": ["stark", "stwo", "github"],
+    "enabled": true
+  },
+  {
+    "id": "gh-noir",
+    "name": "GitHub Releases: noir-lang/noir",
+    "category": "github",
+    "type": "atom",
+    "url": "https://github.com/noir-lang/noir/releases.atom",
+    "tags": ["zk", "noir", "github"],
+    "enabled": true
+  },
+  {
+    "id": "gh-zkdtvm",
+    "name": "GitHub Releases: AntChainOpenLabs/zkDTVM",
+    "category": "github",
+    "type": "atom",
+    "url": "https://github.com/AntChainOpenLabs/zkDTVM/releases.atom",
+    "tags": ["zkvm", "post-quantum", "github"],
+    "enabled": true
+  }
+]
