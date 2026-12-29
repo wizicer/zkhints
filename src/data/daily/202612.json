@@ -595,5 +595,89 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "projects": [
+      {
+        "url": "https://github.com/morgana-proofs/zoltraak",
+        "name": "ZoltraaK VM",
+        "type": "开源",
+        "author": "morgana-proofs",
+        "tags": [
+          "zkEVM",
+          "Osaka",
+          "RCS"
+        ],
+        "summary": {
+          "zh": "基于仿射 Rust DSL 与递归约束系统（RCS）的专用以太坊 Osaka 区块证明器；单颗 24 核 EPYC 7443P 纯 CPU 跑 15 个真实主网块（445.40 MGas）达 6.301 MGas/s（约 4.71 s/块，峰值内存 33.3 GiB），不含密钥构建、I/O 与验证。",
+          "en": "A dedicated affine-Rust DSL and Recursive Constraint Systems (RCS) prover for Ethereum Osaka blocks, sustaining 6.301 MGas/s (~4.71 s/block, 33.3 GiB peak RSS) across 15 mainnet blocks on one 24-core EPYC 7443P CPU, excluding key setup, I/O, and verification.",
+          "ja": "アフィンRust DSLと再帰的制約系（RCS）を用いたEthereum Osaka向け専用zkEVM。24コアEPYC 7443P CPU単体で15メインネットブロック（445.40 MGas）を6.301 MGas/s（約4.71秒/ブロック、ピーク33.3 GiB）で証明し、鍵構築・I/O・検証は除外。"
+        },
+        "slogan": {
+          "zh": "专用zkEVM vs 通用后量子zkVM：ZoltraaK VM与MagnetarVM路线与性能实测对比"
+        }
+      },
+      {
+        "url": "https://github.com/linqining/MagnetarVM",
+        "name": "MagnetarVM",
+        "type": "开源",
+        "author": "linqining",
+        "tags": [
+          "zkVM",
+          "Post-Quantum",
+          "Lean 4"
+        ],
+        "summary": {
+          "zh": "基于 $\\mathbb{F}_{2^{128}}$ 的后量子 RV64IMAC 通用 zkVM，具备 120-bit ZK、零 BN254 链上验证（`116–119 KiB` calldata）与 8 层零 `sorry` Lean 4 形式化证明；$2^{22}$ 周期在 M3 Pro 仅需 2.25–2.47 s，通用证明速度较 Stwo 快 9.6–9.8 倍、较 SP1/RISC Zero 快十倍至数百倍。",
+          "en": "A post-quantum RV64IMAC zkVM over $\\mathbb{F}_{2^{128}}$ with 120-bit ZK, zero-BN254 EVM verification (`116–119 KiB` calldata), and 8-layer zero-`sorry` Lean 4 proofs; proves $2^{22}$ cycles in 2.25–2.47 s on M3 Pro, outperforming Stwo by 9.6–9.8x and SP1/RISC Zero by 13–261x.",
+          "ja": "$\\mathbb{F}_{2^{128}}$ 上の後量子RV64IMAC汎用zkVM。120-bit ZK、BN254不要のオンチェーン検証（116〜119 KiB）、8層sorryゼロのLean 4形式検証を備え、M3 Proで$2^{22}$ サイクルを2.25〜2.47秒で証明（Stwo比9.6〜9.8倍、SP1/RISC Zero比13〜261倍高速）。"
+        },
+        "slogan": {
+          "zh": "【ZK开源】"
+        }
+      }
+    ],
+    "qas": [
+      {
+        "level": "beginner",
+        "question": {
+          "zh": "同为证明以太坊执行，ZoltraaK VM 和 MagnetarVM 的定位有什么不同？",
+          "en": "How do ZoltraaK VM and MagnetarVM differ in focus despite both proving Ethereum execution?",
+          "ja": "同じくEthereumの実行を証明するのに、ZoltraaK VMとMagnetarVMは何が違いますか？"
+        },
+        "answer": {
+          "zh": "ZoltraaK 是专为以太坊主网块定制的高吞吐电路；MagnetarVM 则是通用的后量子 RISC-V zkVM，主打端侧低内存与通用计算。",
+          "en": "ZoltraaK is a custom circuit for high-throughput Ethereum L1 blocks; MagnetarVM is a general-purpose post-quantum RISC-V zkVM built for low-memory client proving.",
+          "ja": "ZoltraaKはL1ブロックの高速証明に特化した専用回路で、MagnetarVMは省メモリな端側証明や汎用計算向けのポスト量子RISC-V zkVMです。"
+        }
+      },
+      {
+        "level": "intermediate",
+        "question": {
+          "zh": "在真实以太坊 L1 区块证明上，两者差距多大、原因是什么？",
+          "en": "How large is the Ethereum L1 proving speed gap between the two, and why?",
+          "ja": "実際のEthereum L1ブロック証明における両者の速度差と、その理由は何ですか？"
+        },
+        "answer": {
+          "zh": "ZoltraaK（6.301 MGas/s）领先约 175–220 倍：它是 Osaka 专用电路，而 MagnetarVM 是在通用 RV64IMAC 上跑 `revm`（0.029–0.036 MGas/s）。",
+          "en": "ZoltraaK VM leads by ~175–220x on L1 blocks (6.301 vs 0.029–0.036 MGas/s) because it uses a custom Osaka circuit, while MagnetarVM runs `revm` on general RV64IMAC with 120-bit PQ-ZK.",
+          "ja": "L1ブロックではZoltraaK VM（6.301 MGas/s）が約175〜220倍高速です。Osaka専用回路に対し、MagnetarVMは汎用RV64IMAC上でrevmを実行し120-bit PQ-ZKを付加しているためです。"
+        }
+      },
+      {
+        "level": "expert",
+        "question": {
+          "zh": "两者在链上验证成本与密码学保证上有什么核心取舍？",
+          "en": "What are the key trade-offs in on-chain gas cost and cryptographic guarantees between the two?",
+          "ja": "オンチェーン検証のGasコストと暗号学的保証（ポスト量子・形式検証）におけるトレードオフは？"
+        },
+        "answer": {
+          "zh": "MagnetarVM 零 BN254 纯后量子上链（116–119 KiB，EIP-7623 保底约 480 万 Gas 起）并附 Lean 4 证明；ZoltraaK 面向链下验证，无 SNARK 压缩壳。",
+          "en": "MagnetarVM drops BN254 for PQ EVM verification (116–119 KiB calldata, ~4.8M+ gas floor under EIP-7623) plus 8-layer zero-`sorry` Lean 4 proofs; ZoltraaK targets off-chain verification without SNARK wrapping.",
+          "ja": "MagnetarVMはBN254を排したPQオンチェーン検証（116〜119 KiBでEIP-7623下限約480万Gas〜）とLean 4形式検証を備える一方、ZoltraaKはオフチェーン検証向けでSNARK圧縮を持ちません。"
+        }
+      }
+    ]
   }
 ]
