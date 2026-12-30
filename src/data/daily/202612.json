@@ -679,5 +679,89 @@
         }
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "projects": [
+      {
+        "url": "https://gov.scroll.io/proposals/90097104780413001128752993492709906833045081283593428807507400957199009605274",
+        "name": "Revised Proposal: Evolving Scroll into a Privacy-Focused, Application-Specific Network for AI",
+        "type": "新闻",
+        "author": "Scroll DAO",
+        "tags": [
+          "Scroll",
+          "zkEVM",
+          "Private AI"
+        ],
+        "summary": {
+          "zh": "Scroll DAO 通过修订提案，将于 2027 年 1 月 6 日升级转型为面向 AI 的许可制隐私网络并停止 DeFi 支持；用户需在 1 月 1 日前关闭 DeFi 仓位撤离（Axelar 跨链桥截止 12 月 31 日），$SCR 将 1:1 迁回以太坊。",
+          "en": "Scroll DAO passed its revised proposal to upgrade on Jan 6, 2027 into a permissioned, privacy-focused AI network ending DeFi support; users must exit DeFi positions by Jan 1 (Axelar bridge closes Dec 31), with $SCR migrating 1:1 to Ethereum.",
+          "ja": "Scroll DAOがAI向け許可制プライバシーネットワークへの転換提案を可決（2027年1月6日アップグレード、DeFiサポート終了）。1月1日までのDeFi撤退（Axelar橋は12月31日締切）と$SCRのEthereumへの1:1移行が進む。"
+        },
+        "slogan": {
+          "zh": "Scroll转型许可制隐私AI网络并限期撤离DeFi；Starknet拟建独立后量子L1"
+        }
+      },
+      {
+        "url": "https://www.starknet.io/L1/",
+        "name": "Starknet L1: Post-Quantum, AI-Ready",
+        "type": "新闻",
+        "author": "Starknet",
+        "tags": [
+          "Starknet",
+          "Post-Quantum",
+          "Merged Mining"
+        ],
+        "summary": {
+          "zh": "Starknet 公布独立后量子结算层 Starknet L1 方案，拟于 2027 Q1 上线主网并迁出以太坊 L2 结算；采用纯哈希后量子密码学、无智能合约且序列器内嵌 STARK 验证，社区民调约 94% 支持引入比特币合并挖矿获取 $STRK 奖励。",
+          "en": "Starknet unveiled Starknet L1, an independent hash-based post-quantum settlement layer targeted for Q1 2027 mainnet to replace Ethereum settlement; featuring no smart contracts and sequencer-embedded STARK verification, with ~94% poll support for Bitcoin merged mining in $STRK.",
+          "ja": "Starknetが独立系ポスト量子決済層Starknet L1（2027年Q1メインネット予定、Ethereum決済からの移行）を発表。スマートコントラクトを持たずシーケンサ内蔵STARK検証を採用し、Bitcoinマージマイニング（$STRK報酬）導入案に約94%が賛成した。"
+        },
+        "slogan": {
+          "zh": "【ZK新闻】"
+        }
+      }
+    ],
+    "qas": [
+      {
+        "level": "beginner",
+        "question": {
+          "zh": "为什么 Scroll 和 Starknet 都要调整原本的通用以太坊 L2 定位？",
+          "en": "Why are both Scroll and Starknet pivoting away from a standard general-purpose Ethereum L2 model?",
+          "ja": "なぜScrollとStarknetは従来の汎用Ethereum L2路線を見直しているのですか？"
+        },
+        "answer": {
+          "zh": "通用 L2 竞争白热化促使项目寻找差异化方向：Scroll 转向许可制隐私 AI 基础设施，而 Starknet 希望借助独立 L1 加快推进后量子安全与自主结算。",
+          "en": "Fierce general-L2 competition is pushing specialization: Scroll is pivoting to permissioned private AI infrastructure, while Starknet seeks faster, independent post-quantum settlement.",
+          "ja": "汎用L2の競争激化により差別化が求められており、Scrollは許可制のAIプライバシー基盤へ、Starknetは独自のポスト量子決済層による自律進化へ舵を切っています。"
+        }
+      },
+      {
+        "level": "intermediate",
+        "question": {
+          "zh": "Scroll 转型后，原有 DeFi 资产和 $SCR 代币怎么处理？",
+          "en": "How are existing DeFi assets and $SCR handled after Scroll's pivot?",
+          "ja": "Scrollの転換後、既存のDeFi資産と$SCRはどう扱われますか？"
+        },
+        "answer": {
+          "zh": "Scroll 将于 2027 年 1 月 6 日升级并停止 DeFi 支持，用户需在 1 月 1 日前平仓撤离（Axelar 跨链桥 12 月 31 日截止）；$SCR 将 1:1 迁回以太坊主网，官方桥至少开放至 2027 年夏季。",
+          "en": "DeFi support ends with the Jan 6, 2027 upgrade, so users must close positions by Jan 1 (Axelar closes Dec 31); $SCR migrates 1:1 to Ethereum with the official bridge open through summer 2027.",
+          "ja": "2027年1月6日のアップグレードでDeFiが終了するため1月1日までの撤退が必要です（Axelarは12月31日締切）。$SCRはEthereumへ1:1移行され、公式ブリッジは2027年夏頃まで維持されます。"
+        }
+      },
+      {
+        "level": "expert",
+        "question": {
+          "zh": "Starknet L1 为什么设计成“无智能合约 + 比特币合并挖矿 + 纯哈希后量子”？",
+          "en": "Why does Starknet L1 combine no smart contracts, Bitcoin merged mining, and hash-based post-quantum cryptography?",
+          "ja": "Starknet L1が「コントラクトなし＋Bitcoinマージマイニング＋ハッシュベースPQ暗号」を採る理由は？"
+        },
+        "answer": {
+          "zh": "智能合约仍留在现有 L2，新 L1 只专注极简结算与序列器内嵌 STARK 验证；纯哈希签名可独立实现后量子安全而无需等待以太坊，合并挖矿则能直接复用比特币算力冷启动安全。",
+          "en": "Smart contracts stay on the L2 while L1 handles minimal settlement with sequencer-embedded STARK verification; hash-based crypto achieves post-quantum readiness ahead of Ethereum, and merged mining bootstraps security from Bitcoin hashrate.",
+          "ja": "スマートコントラクトはL2に残し、L1はシーケンサ内蔵STARK検証による最小限の決済に専念します。ハッシュベース暗号でEthereumに先んじてPQ耐性を確保し、マージマイニングでBitcoin算力から安全性を確保します。"
+        }
+      }
+    ]
   }
 ]
