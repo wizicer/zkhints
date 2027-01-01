@@ -22,6 +22,7 @@ import news2609 from "./202609.json" with { type: "json" };
 import news2610 from "./202610.json" with { type: "json" };
 import news2611 from "./202611.json" with { type: "json" };
 import news2612 from "./202612.json" with { type: "json" };
+import news2701 from "./202701.json" with { type: "json" };
 
 // Import avatars for each category
 import paperImg from "../../assets/hinta/paper.png";
@@ -85,6 +86,7 @@ export const newsData: ProcessedDailyNewsItem[] = [
   ...news2610,
   ...news2611,
   ...news2612,
+  ...news2701,
 ].map((item: DailyNewsItem): ProcessedDailyNewsItem => {
   const [year, month, day] = item.date.split("-");
   return {
