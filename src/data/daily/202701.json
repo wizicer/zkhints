@@ -1,0 +1,87 @@
+[
+  {
+    "date": "2027-01-01",
+    "projects": [
+      {
+        "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition",
+        "name": "Accelerating Cryptographic Algorithm Transition Timelines",
+        "type": "新闻",
+        "author": "NIST",
+        "tags": [
+          "Ed25519",
+          "NIST",
+          "Post-Quantum"
+        ],
+        "summary": {
+          "zh": "美国国家标准与技术研究院（NIST）联合 NSA、CISA 等机构于 12 月 30 日发布加速迁移时间表，宣布自即日起将包括 Ed25519、P-256 在内的 384 位以下椭圆曲线列为“已弃用（deprecated）”，并将于 2027 年 12 月 31 日后禁止用于新签名与密钥协商。",
+          "en": "On Dec 30, NIST, NSA, and CISA issued accelerated transition timelines immediately deprecating prime-field elliptic curves under 384 bits—including Ed25519 and P-256—and disallowing them for new signatures and key establishment after Dec 31, 2027.",
+          "ja": "12月30日、NISTとNSA・CISA等は暗号移行の前倒し日程を発表し、Ed25519やP-256を含む384ビット未満の楕円曲線を即日で非推奨（deprecated）とし、2027年12月31日以降は新規署名・鍵交換での利用を禁止するとした。"
+        },
+        "slogan": {
+          "zh": "NIST联合NSA等将Ed25519与P-256列为已弃用，2027年底后禁用于新签名"
+        },
+        "notes": {
+          "zh": [
+            "与 12 月 2 日针对前沿 AI 实验室密码分析发现的警告一脉相承，但官方未公布具体损失了多少比特安全强度。",
+            "同日声明还将配对密码学（Pairings，多见于加密货币）、DSA 与 IKE 群 22–24 列为“最脆弱，需立即缓解”。",
+            "384 位及以上曲线（P-384、P-521、Ed448）与 RSA-2048+ 将于 2028 年底弃用，量子脆弱公钥算法拟于 2032 年底全面禁用。",
+            "2027 年底禁用后，旧签名验证及与后量子方案组合的混合模式仍被允许作为过渡。"
+          ],
+          "en": [
+            "Follows the Dec 2 warning on US frontier AI lab findings, though agencies still withheld exact bit-security losses.",
+            "Same Dec 30 statement flags pairings (heavily used in crypto), DSA, and IKE groups 22–24 as most vulnerable for immediate mitigation.",
+            "Curves >= 384 bits (P-384, P-521, Ed448) and RSA-2048+ deprecate after 2028, with quantum-vulnerable public-key schemes disallowed after 2032.",
+            "Legacy signature verification and hybrid combinations with post-quantum schemes remain permitted past the 2027 cutoff."
+          ],
+          "ja": [
+            "12月2日の米先端AI研究所の暗号解読知見に関する警告の続報だが、具体的な安全性ビット低下幅は非公開のまま。",
+            "同声明はペアリング暗号（暗号資産で多用）、DSA、IKE群22〜24を「最も脆弱・即時緩和対象」に指定。",
+            "384ビット以上（P-384・P-521・Ed448）やRSA-2048+は2028年末に非推奨化され、2032年末に全量子脆弱暗号が原則禁止予定。",
+            "2027年末以降も既存署名の検証やポスト量子暗号とのハイブリッド構成での併用は引き続き認められる。"
+          ]
+        }
+      }
+    ],
+    "qas": [
+      {
+        "level": "beginner",
+        "question": {
+          "zh": "这次消息说 Ed25519 被“弃用”，是不是意味着它已经被彻底破解了？",
+          "en": "Does NIST deprecating Ed25519 mean it is completely broken right now?",
+          "ja": "Ed25519の非推奨化は、すでに完全に解読されたことを意味しますか？"
+        },
+        "answer": {
+          "zh": "不是。目前没有公开的现实破解手段，路透社也报道此次并非威胁骤然升级；官方只是把联邦与合规迁移时间表大幅提前（2027 年底后禁用于新签名）。",
+          "en": "No. There is no known practical break in the wild; agencies simply pulled compliance and migration deadlines sharply forward, banning new uses after 2027.",
+          "ja": "いいえ。実用的な解読手法は確認されておらず、当局が連邦・標準の移行期限を大幅に前倒しし、2027年末以降の新規利用を禁止したものです。"
+        }
+      },
+      {
+        "level": "intermediate",
+        "question": {
+          "zh": "除了 Ed25519，区块链常用的 `secp256k1` 和 `X25519` 也受影响吗？",
+          "en": "Besides Ed25519, are `secp256k1` and `X25519` also covered by this warning?",
+          "ja": "Ed25519以外に、ブロックチェーンで使われる `secp256k1` や `X25519` も対象ですか？"
+        },
+        "answer": {
+          "zh": "是的。联合声明明确针对“除 P-384 和 P-521 之外的素数域椭圆曲线”，在密码学类别上同样涵盖 `X25519` 与比特币/以太坊常用的 `secp256k1`。",
+          "en": "Yes. The joint statement targets prime-field elliptic curves other than P-384 and P-521, which cryptographically encompasses `X25519` and `secp256k1` as well.",
+          "ja": "はい。声明は「P-384とP-521以外の素体楕円曲線」を対象としており、暗号分類上 `X25519` や `secp256k1` も同様に含まれます。"
+        }
+      },
+      {
+        "level": "expert",
+        "question": {
+          "zh": "对 ZK 与区块链协议来说，配对（Pairings）和短曲线预警意味着什么迁移优先级？",
+          "en": "What migration priorities do the pairing and short-curve warnings imply for ZK and blockchain protocols?",
+          "ja": "ペアリングと短曲線への警告は、ZK・ブロックチェーンの移行優先度にどう影響しますか？"
+        },
+        "answer": {
+          "zh": "基于 BN254/BLS12-381 等椭圆曲线配对的 SNARK（如 Groth16）被划入最高紧急度；行业正加速向基于哈希或格密码的透明/后量子证明（如 STARK、BaseFold）以及 ML-DSA/LMS 等签名迁移。",
+          "en": "Pairing-based SNARKs (e.g., Groth16 over BN254/BLS12-381) fall into the highest-urgency tier, accelerating shifts toward hash- or lattice-based PQ proofs (STARKs, BaseFold) and ML-DSA/hash-based signatures.",
+          "ja": "BN254等を使うペアリング型SNARK（Groth16等）が最高緊急度に位置付けられたため、ハッシュ・格子ベースのPQ証明（STARK・BaseFold）やML-DSA等への移行が急務となります。"
+        }
+      }
+    ]
+  }
+]
