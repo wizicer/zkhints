@@ -83,5 +83,90 @@
         }
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "projects": [
+      {
+        "url": "https://www.globenewswire.com/news-release/2026/12/30/3428644/0/en/zcash-targets-january-2027-for-post-quantum-private-payments.html",
+        "name": "Zcash Targets January 2027 for Post-Quantum Private Payments",
+        "type": "新闻",
+        "author": "Zakura",
+        "tags": [
+          "Zcash",
+          "Hinoki",
+          "Post-Quantum"
+        ],
+        "summary": {
+          "zh": "Valar Group 与 Project Tachyon 联合推出的 Zakura 团队公布后量子零知识证明系统 Hinoki，拟通过 2027 年 1 月的 NU9 网络升级替代现有椭圆曲线 zk-SNARK，无需用户手动迁移即可保护现有屏蔽资金池。",
+          "en": "Zakura (founded by Valar Group and Project Tachyon) unveiled Hinoki, a post-quantum ZK proof system targeted for Zcash's January 2027 NU9 upgrade to replace elliptic-curve zk-SNARKs without requiring users to manually migrate shielded funds.",
+          "ja": "Valar GroupとProject Tachyonが設立したZakuraは、後量子ZK証明システムHinokiを発表した。2027年1月のNU9アップグレードで既存の楕円曲線zk-SNARKを置き換え、手動の資金移行なしでシールドプールを保護する。"
+        },
+        "slogan": {
+          "zh": "Zcash 拟于 2027 年 1 月 NU9 升级部署后量子 ZK 证明系统 Hinoki，手机端约 0.5 秒出证"
+        },
+        "notes": {
+          "zh": [
+            "Hinoki 采用基于 BLAKE2 等哈希原语的抗量子证明方案，基准测试在 iPhone 16e 上出证约 529 ms、验证约 42 ms。",
+            "此前 Valar Group 已于 12 月 17 日上线面向透明地址的后量子签名方案 Bonsai。",
+            "2026 年 7 月上线的 Ironwood 屏蔽池已预留量子可恢复性，使本次可原地升级。",
+            "Valar Group 与 Project Tachyon 过去 12 个月贡献了 Zcash 核心协议 53% 的开发量。"
+          ],
+          "en": [
+            "Hinoki uses hash-based primitives (such as BLAKE2), proving a payment in ~529 ms and verifying in ~42 ms on an iPhone 16e.",
+            "Valar Group previously shipped Bonsai on Dec 17 for quantum-resistant transparent addresses.",
+            "The Ironwood pool (launched July 2026) built in quantum recoverability, enabling in-place upgrades.",
+            "Valar Group and Project Tachyon contributed 53% of Zcash core protocol development over the past 12 months."
+          ],
+          "ja": [
+            "HinokiはBLAKE2等のハッシュベース手法を採用し、iPhone 16eで証明約529 ms・検証約42 msを達成。",
+            "Valar Groupは12月17日に透明アドレス向け後量子署名Bonsaiを先行公開済み。",
+            "2026年7月稼働のIronwoodプールに量子回復性が組み込まれており、資金移動なしで移行可能。",
+            "Valar GroupとProject Tachyonは直近12か月でZcashコア開発の53%を担っている。"
+          ]
+        }
+      }
+    ],
+    "qas": [
+      {
+        "level": "beginner",
+        "question": {
+          "zh": "Zcash 升级到 Hinoki 后，用户需要手动把屏蔽池里的 ZEC 转移到新地址吗？",
+          "en": "After Zcash upgrades to Hinoki, do users need to manually migrate shielded ZEC to new addresses?",
+          "ja": "ZcashのHinoki移行後、ユーザーはシールドされたZECを手動で新アドレスへ移す必要がありますか？"
+        },
+        "answer": {
+          "zh": "不需要。NU9 升级直接对现有屏蔽池进行原地升级，用户无需手动迁移资金。",
+          "en": "No. The NU9 upgrade transitions existing shielded pools in place without requiring manual fund migrations.",
+          "ja": "いいえ。NU9アップグレードは既存のシールドプールをそのまま移行するため、手動での資金移動は不要です。"
+        }
+      },
+      {
+        "level": "intermediate",
+        "question": {
+          "zh": "为什么 Zcash 要在 2027 年 1 月就用哈希型证明替换椭圆曲线 zk-SNARK？",
+          "en": "Why is Zcash replacing elliptic-curve zk-SNARKs with hash-based proofs in January 2027?",
+          "ja": "なぜZcashは2027年1月に楕円曲線zk-SNARKをハッシュベース証明へ置き換えるのですか？"
+        },
+        "answer": {
+          "zh": "现有椭圆曲线证明在量子计算与前沿密码分析下存在长期隐患；换成纯哈希原语证明可消除对椭圆曲线假设的依赖，提前完成全网抗量子防御。",
+          "en": "Elliptic-curve proofs face long-term quantum and cryptanalytic risks; switching to hash-based proofs removes curve assumptions ahead of broader ecosystem timelines.",
+          "ja": "楕円曲線ベースの証明は量子計算や先進的暗号解読の脅威に晒されるため、曲線仮定に依存しないハッシュベース証明へ前倒しで移行するためです。"
+        }
+      },
+      {
+        "level": "expert",
+        "question": {
+          "zh": "Zakura、Bonsai 与 Hinoki 在 Zcash 后量子防线中分别承担什么角色？",
+          "en": "What roles do Zakura, Bonsai, and Hinoki play in Zcash's post-quantum stack?",
+          "ja": "Zcashの後量子スタックにおいてZakura・Bonsai・Hinokiはそれぞれ何の役割を担いますか？"
+        },
+        "answer": {
+          "zh": "Zakura 是基于 Zebra 分叉的高性能 Rust 全节点与研发协同体；Bonsai 负责透明地址的后量子数字签名；Hinoki 则负责屏蔽交易的零知识证明层。",
+          "en": "Zakura is the Zebra-forked Rust full node and engineering initiative; Bonsai provides post-quantum signatures for transparent addresses; Hinoki handles the ZK proof layer for shielded payments.",
+          "ja": "ZakuraはZebra由来の高速Rustフルノードおよび開発基盤、Bonsaiは透明アドレス用の後量子署名、Hinokiはシールド取引のZK証明層を担当します。"
+        }
+      }
+    ]
   }
 ]
